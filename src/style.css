@@ -189,3 +189,52 @@ button:hover {
     font-size: 27px;
   }
 }
+.bead-animation {
+  width: 100%;
+  max-width: 300px;
+  margin: 15px auto;
+}
+
+.bead-svg {
+  width: 100%;
+  overflow: visible;
+}
+
+.bead-string {
+  fill: none;
+  stroke: #b9a487;
+  stroke-width: 2;
+  stroke-dasharray: 500;
+  stroke-dashoffset: 500;
+  animation: drawString 2s ease forwards;
+}
+
+.animated-bead {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: beadAppear 0.55s ease forwards;
+}
+
+@keyframes drawString {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes beadAppear {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+
+  70% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
