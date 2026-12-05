@@ -70,7 +70,7 @@ function App() {
       اكتشفوا التفاصيل ←
     </button>
   </section>
-)}}
+)}
 
       {scene === 3 && (
         <section className="scene">
