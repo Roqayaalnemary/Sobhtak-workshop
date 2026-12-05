@@ -1,7 +1,8 @@
 import { useState } from 'react'
+import { createRoot } from 'react-dom/client'
 import './style.css'
 
-export default function App() {
+function App() {
   const [scene, setScene] = useState(0)
 
   return (
@@ -87,3 +88,5 @@ export default function App() {
     </main>
   )
 }
+
+createRoot(document.getElementById('root')).render(<App /
